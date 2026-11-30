@@ -1,14 +1,20 @@
 # Shruti Mishra — Personal Portfolio
 
-A responsive portfolio built with semantic HTML, CSS, and vanilla JavaScript. The refinement layer in `enhancements.css` adds a portrait-led hero, richer skill cards, responsive layouts, and a dedicated resume section.
+A responsive personal portfolio built with semantic HTML, CSS, and vanilla JavaScript.
 
 ## Local preview
 
-From the repository root, run `python -m http.server 5500` and open `http://localhost:5500`.
+From the repository root, run:
 
-## Add the profile image and resume
+```bash
+python -m http.server 5500
+```
 
-Place the supplied portrait at `assets/shruti.webp` (WebP is recommended; the page uses a 4:5 crop and `object-fit: cover`). Place the resume PDF at `assets/resume.pdf`. The photo and resume are referenced by the page but need to be added to the repository as binary assets.
+Open `http://localhost:5500`.
+
+## Portrait and resume assets
+
+The profile card can display the portrait at `assets/shruti.webp`. If the file is absent, its SM monogram remains visible. Add a resume PDF at `assets/resume.pdf` to enable the download buttons.
 
 ## GitHub Pages
 
@@ -19,7 +25,7 @@ Place the supplied portrait at `assets/shruti.webp` (WebP is recommended; the pa
 
 ## Updating the site
 
-- Edit projects and certifications in `index.html`.
-- Edit styling in `style.css` or the refinement layer `enhancements.css`.
-- The skills cards use descriptive tags and animated decorative bars, not proficiency percentages.
-- Current-learning content has been removed; the resume section now has a dedicated navigation link and download button.
+- Edit project and certification cards in `index.html`.
+- Edit base styling in `style.css` and refinements in `enhancements.css`.
+- Skill cards show technologies without proficiency percentages.
+- The current-learning block has been removed. The Resume section is linked in navigation.
