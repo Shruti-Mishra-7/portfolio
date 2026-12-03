@@ -1,40 +1,31 @@
-# Shruti Mishra — Portfolio
+# Shruti Mishra — Personal Portfolio
 
-I made this portfolio to introduce myself, share the projects I am working on, and document the tools and technologies I am learning as a computer science student focused on AI and machine learning.
+A modern, responsive personal portfolio built with semantic HTML5, CSS3, and vanilla JavaScript.
 
-The site is built with semantic HTML, CSS, and vanilla JavaScript. It does not need a framework, build step, paid service, or external icon package.
-
-## Run it locally
-
-From the project folder, start a simple local server:
+## Local preview
 
 ```bash
+# Python 3
 python -m http.server 5500
 ```
 
-Then visit <http://localhost:5500> in your browser.
+Open `http://localhost:5500` in a browser.
 
-## Add my portrait and resume
+## GitHub Pages
 
-The profile card expects my portrait at `assets/shruti.webp`. The image is contained within the original profile-card layout and scales down on smaller screens. If the image file is missing, the SM monogram is used instead.
+1. Push these files to the `main` branch.
+2. Open the repository **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose `main` and `/ (root)`, then save.
+5. The site will be available from the Pages URL shown in Settings.
 
-The resume links expect a PDF at `assets/resume.pdf`. Add the PDF at that path to make the resume download work.
+## Updating placeholders
 
-## Publish with GitHub Pages
+Search for these placeholders in `index.html` and replace them when available:
 
-1. Open this repository’s **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select the `main` branch and `/ (root)` folder, then save.
-4. Open the published Pages URL displayed in the Pages settings when deployment finishes.
+- `[LinkedIn URL]`
+- `[Resume PDF URL]`
+- `[Add your email]`
+- `[DesiMoo GitHub URL]`
 
-## Updating the portfolio
-
-- Edit the project cards and certification entries in `index.html`.
-- The skills section has a labeled icon for every listed tool. The small diagrams are decorative and do not show proficiency scores.
-- Resume content is linked from the navigation and the hero; replace `assets/resume.pdf` when I update my resume.
-- Main site styles are in `style.css`; responsive portfolio refinements are in `enhancements.css`.
-- Theme selection, the mobile menu, scroll reveals, and the lightweight hero particle background are handled in `script.js`.
-
-## Accessibility and motion
-
-The page uses semantic sections, a skip link, visible keyboard focus, responsive layouts, and reduced-motion handling for decorative animations.
+Add a resume PDF or images to `assets/` and update the matching links as needed. Additional certifications can be added by duplicating a `.cert-card` entry.
