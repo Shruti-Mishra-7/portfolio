@@ -1,31 +1,67 @@
-# Shruti Mishra — Personal Portfolio
+# Shruti Mishra — Portfolio
 
-A modern, responsive personal portfolio built with semantic HTML5, CSS3, and vanilla JavaScript.
+A personal portfolio showcasing my background as a Computer Science student focused on Artificial Intelligence and Machine Learning, the projects I have worked on, my technical skills, and my learning journey.
 
-## Local preview
+The website is built using **HTML, CSS, and vanilla JavaScript**. It is lightweight, responsive, and does not require a framework, build step, or paid service.
+
+## Run Locally
+
+Open the project folder in your terminal and run:
 
 ```bash
-# Python 3
 python -m http.server 5500
 ```
 
-Open `http://localhost:5500` in a browser.
+Then visit:
 
-## GitHub Pages
+<http://localhost:5500>
 
-1. Push these files to the `main` branch.
-2. Open the repository **Settings → Pages**.
+## Assets
+
+The portfolio uses the following files:
+
+- **Profile portrait:** `assets/shruti.webp`
+- **Resume:** `assets/Shruti_Resume_v3.pdf`
+
+Make sure these files are present in the `assets/` folder.
+
+The resume is linked from the portfolio so visitors can view or download it. Replace the PDF whenever the resume is updated, keeping the same filename to preserve the link.
+
+If the portrait is unavailable, the profile card falls back to the SM monogram.
+
+## Publish with GitHub Pages
+
+1. Open the portfolio repository on GitHub.
+2. Navigate to **Settings → Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose `main` and `/ (root)`, then save.
-5. The site will be available from the Pages URL shown in Settings.
+4. Select the `main` branch and `/ (root)` folder.
+5. Click **Save**.
+6. Wait for the deployment to finish. GitHub will display the published website URL in the Pages settings.
 
-## Updating placeholders
+## Updating the Portfolio
 
-Search for these placeholders in `index.html` and replace them when available:
+- **`index.html`** — Update profile information, skills, projects, certifications, statistics, and other portfolio content.
+- **`style.css`** — Main website styling, layout, and responsive design.
+- **`script.js`** — Theme switching, mobile navigation, scroll effects, and interactive elements.
+- **`assets/`** — Profile portrait, resume, and project-related images or graphics.
 
-- `[LinkedIn URL]`
-- `[Resume PDF URL]`
-- `[Add your email]`
-- `[DesiMoo GitHub URL]`
+### Projects and Skills
 
-Add a resume PDF or images to `assets/` and update the matching links as needed. Additional certifications can be added by duplicating a `.cert-card` entry.
+The projects section highlights selected work with supporting visuals and descriptions.
+
+The skills section reflects the technologies and tools listed in my resume, along with the tools I am currently learning.
+
+## Accessibility and Responsive Design
+
+The portfolio includes:
+
+- Semantic HTML structure.
+- Responsive layouts for desktop and mobile screens.
+- Keyboard-accessible navigation and visible focus states.
+- A skip-to-content link.
+- Reduced-motion support for decorative animations.
+- Light and dark theme options.
+
+---
+
+**Built with HTML, CSS, and JavaScript.**
